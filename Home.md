@@ -17,10 +17,12 @@ UC2 - As an end user of TrustNet mobile app,
 when i open the app and type a search text, 
 then upon clicking the search button I should be shown 3 recommendation
 
+# Solution
+
 Mobile App during install:
 - will ask permission to access phone book
 
-Mobile App during usage:
+Mobile App when opened:
 - will read phone book contacts
 - load main page
 
