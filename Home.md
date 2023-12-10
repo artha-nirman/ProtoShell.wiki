@@ -26,3 +26,16 @@ Mobile App when opened:
 - will read phone book contacts
 - load main page
 
+
+journey
+    title TrustNet App Install
+    section Read Privacy and Permissions
+      Read privacy promise: 3: Aara
+      Read certifications: 4: Aara
+      
+    section Install App
+      Provide phonebook access: 4: Aara
+      Install app: 5: Aara
+
+App design:
+
