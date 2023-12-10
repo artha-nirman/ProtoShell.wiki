@@ -26,17 +26,17 @@ Mobile App when opened:
 - will read phone book contacts
 - load main page
 
-'''mermaid
+```mermaid
 journey
     title TrustNet App Install
     section Read Privacy and Permissions
-      Read privacy promise: 3: Aara
-      Read certifications: 4: Aara
+      Read privacy promise: 3: Aara, Nidhi
+      Read certifications: 4: Aara, Nidhi
       
     section Install App
-      Provide phonebook access: 4: Aara
-      Install app: 5: Aara
-'''
+      Provide phonebook access: 3: Aara
+      Install app: 4: Aara, Nidhi
+```
 
 App design:
 
