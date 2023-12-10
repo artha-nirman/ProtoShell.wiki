@@ -26,6 +26,7 @@ Mobile App when opened:
 - will read phone book contacts
 - load main page
 
+# User Journeys
 ```mermaid
 journey
     title TrustNet App Install
