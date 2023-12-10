@@ -26,7 +26,7 @@ Mobile App when opened:
 - will read phone book contacts
 - load main page
 
-
+'''mermaid
 journey
     title TrustNet App Install
     section Read Privacy and Permissions
@@ -36,6 +36,7 @@ journey
     section Install App
       Provide phonebook access: 4: Aara
       Install app: 5: Aara
+'''
 
 App design:
 
