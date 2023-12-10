@@ -43,9 +43,9 @@ journey
 
 Here is the link to TrustNet's [TrustNet's Figma design pages](https://www.figma.com/file/Em0vukICWDfdNGgBSxED0h/TT-Mobile-Prototype?type=design&t=MHDspgrZbU5AdVrc-6). 
 
-![image](https://github.com/TurstNet/ProtoShell/assets/20618830/5b05d5b9-7af5-4ae9-9228-67fec80646d0)
+<img src ="https://github.com/TurstNet/ProtoShell/assets/20618830/5b05d5b9-7af5-4ae9-9228-67fec80646d0" width="400" height="800">
 
-![image](https://github.com/TurstNet/ProtoShell/assets/20618830/846cc154-0ba3-486e-9b2b-fe4fce1d6f83)
+<img src ="https://github.com/TurstNet/ProtoShell/assets/20618830/846cc154-0ba3-486e-9b2b-fe4fce1d6f83" width="400" height="800">
 
-![image](https://github.com/TurstNet/ProtoShell/assets/20618830/8c40cc0d-6463-4906-a9a4-a6792631d794)
+<img src ="https://github.com/TurstNet/ProtoShell/assets/20618830/8c40cc0d-6463-4906-a9a4-a6792631d794" width="400" height="800">
 
