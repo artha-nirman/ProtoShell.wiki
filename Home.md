@@ -4,7 +4,7 @@ Welcome to the TrustNet's ProtoShell wiki!
 This is a prototype for TrustNet platform. MVP will have mobile as the only channel and frontend for the end users. Hence idea is to build a working prototype that has real:
 * Mobile App 
 * API
-* AIBackend
+* AI-Backend
 
 
 # Prototype use case:
