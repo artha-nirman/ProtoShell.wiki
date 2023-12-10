@@ -1,10 +1,10 @@
-Welcome to the ProtoShell wiki!
+Welcome to the TrustNet's ProtoShell wiki!
 
 # Objective:
-This is shell for the prototype of the TrustNet platform. MVP will have mobile as the only channel and frontend for end users. Hence idea is to build a working prototype that has real 
-- Mobile App 
-- API
-- AIBackend
+This is a prototype for TrustNet platform. MVP will have mobile as the only channel and frontend for the end users. Hence idea is to build a working prototype that has real:
+* Mobile App 
+* API
+* AIBackend
 
 
 # Prototype use case:
